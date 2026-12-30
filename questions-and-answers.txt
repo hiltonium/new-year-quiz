@@ -9,8 +9,12 @@ ROUND 1: MUSIC (questions 1 to 5)
 ============================================================
 
 1.  Taylor Swift got married in July. Who did she marry?
+      A) Tom Brady
+      B) Travis Kelce
+      C) Her cat, Olivia Benson
+      D) Ed Sheeran
 
-    ANSWER: Travis Kelce
+    ANSWER: B) Travis Kelce
     Extra:  The American football star and Taylor married at Madison Square
             Garden in New York.
 
@@ -25,21 +29,34 @@ ROUND 1: MUSIC (questions 1 to 5)
 
 3.  Which former One Direction star set a record by playing 12 concerts in one
     run at Wembley Stadium?
+      A) Louis Tomlinson
+      B) Zayn Malik
+      C) Niall Horan
+      D) Harry Styles
 
-    ANSWER: Harry Styles
+    ANSWER: D) Harry Styles
     Extra:  Coldplay held the old record, with 10 nights in 2025.
 
 4.  In January, Robbie Williams scored his 16th UK Number 1 album, passing
     which band's record?
+      A) The Beatles
+      B) Oasis
+      C) Queen
+      D) Take That
 
-    ANSWER: The Beatles
+    ANSWER: A) The Beatles
     Extra:  The album was called "Britpop".
 
 5.  Which 1980s festive favourite was the UK's Christmas Number 1 in 2026, for
     a record third time?
+      A) "Merry Christmas Everyone"
+      B) "Fairytale of New York"
+      C) "Last Christmas"
+      D) "Driving Home for Christmas"
 
-    ANSWER: "Last Christmas" by Wham!
-    Extra:  No other song has been Christmas Number 1 three times.
+    ANSWER: C) "Last Christmas"
+    Extra:  It is by Wham! No other recording has been Christmas Number 1
+            three times.
 
 
 ============================================================
@@ -69,14 +86,22 @@ ROUND 2: MOVIES (questions 6 to 10)
 
 8.  Robert Downey Jr. used to be Iron Man. Which villain does he play in
     "Avengers: Doomsday"?
+      A) Magneto
+      B) Loki
+      C) Thanos
+      D) Doctor Doom
 
-    ANSWER: Doctor Doom
+    ANSWER: D) Doctor Doom
     Extra:  The film took $1 billion in six days.
 
 9.  "The Devil Wears Prada 2" brought back Meryl Streep as Miranda Priestly.
     What is the name of her fashion magazine?
+      A) Vogue
+      B) Runway
+      C) Stiletto
+      D) Catwalk
 
-    ANSWER: Runway
+    ANSWER: B) Runway
     Extra:  Anne Hathaway, Emily Blunt and Stanley Tucci all came back too.
 
 10. In November, which actor was announced as the new James Bond?
@@ -94,8 +119,12 @@ ROUND 3: SPORT (questions 11 to 15)
 ============================================================
 
 11. Which country won the 2026 men's football World Cup?
+      A) Argentina
+      B) Spain
+      C) England
+      D) France
 
-    ANSWER: Spain
+    ANSWER: B) Spain
     Extra:  They beat Argentina 1–0 after extra time, with a goal from Ferran
             Torres.
 
@@ -112,14 +141,22 @@ ROUND 3: SPORT (questions 11 to 15)
 
 13. Which teenager won the World Darts Championship in January, along with £1
     million?
+      A) Luke Humphries
+      B) Michael van Gerwen
+      C) Gian van Veen
+      D) Luke Littler
 
-    ANSWER: Luke Littler
+    ANSWER: D) Luke Littler
     Extra:  He was 18, and it was his second world title in a row.
 
 14. I Am Maximus regained his Grand National title. Which legendary horse was
     the last to do that, in 1977?
+      A) Red Rum
+      B) Desert Orchid
+      C) Aldaniti
+      D) Shergar
 
-    ANSWER: Red Rum
+    ANSWER: A) Red Rum
     Extra:  Red Rum won the race three times in all.
 
 15. How did King Charles and Queen Camilla arrive at the Commonwealth Games
@@ -162,8 +199,12 @@ ROUND 4: GENERAL KNOWLEDGE (questions 16 to 20)
 
 18. Which long-awaited video game finally came out in November and made a
     record $3.79 billion on its first day?
+      A) Minecraft 2
+      B) Fortnite 2
+      C) Half-Life 3
+      D) Grand Theft Auto VI (GTA 6)
 
-    ANSWER: Grand Theft Auto VI (GTA 6)
+    ANSWER: D) Grand Theft Auto VI (GTA 6)
     Extra:  The last one came out in 2013, before the teenagers in this room
             were at school.
 
@@ -194,8 +235,12 @@ ROUND 5: GEOGRAPHY (questions 21 to 25)
 
 21. The 2026 football World Cup was shared by three countries. Two were the
     USA and Canada. What was the third?
+      A) Jamaica
+      B) Mexico
+      C) Cuba
+      D) Brazil
 
-    ANSWER: Mexico
+    ANSWER: B) Mexico
     Extra:  It was the first World Cup hosted by three countries.
 
 22. LEGO's biggest ever 3D set, with 12,060 pieces, is a model of the Sagrada
@@ -210,8 +255,12 @@ ROUND 5: GEOGRAPHY (questions 21 to 25)
             in 1882, so no rush with the LEGO one.
 
 23. On 1 January 2026, which country swapped its money, the lev, for the euro?
+      A) Poland
+      B) Romania
+      C) Hungary
+      D) Bulgaria
 
-    ANSWER: Bulgaria
+    ANSWER: D) Bulgaria
     Extra:  It was the 21st country to join the euro.
 
 24. The 2026 Winter Olympics were held in a country that looks like something
@@ -226,8 +275,12 @@ ROUND 5: GEOGRAPHY (questions 21 to 25)
 
 25. August's total solar eclipse passed over Greenland, Spain and which island
     country, famous for volcanoes and hot springs?
+      A) Madagascar
+      B) Ireland
+      C) Iceland
+      D) Japan
 
-    ANSWER: Iceland
+    ANSWER: C) Iceland
     Extra:  It was Iceland's first total solar eclipse since 1954.
 
 
